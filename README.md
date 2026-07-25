@@ -1,6 +1,6 @@
 <div align="center">
 
-sabina — writes frontend code, argues with css.
+_not all heroes wear capes, some just fix merge conflicts_
 
 <img src="./assets/forest.svg" width="100%">
 
