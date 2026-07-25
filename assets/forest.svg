@@ -1,0 +1,97 @@
+<svg width="100%" viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Line-art pine forest scene</title>
+<desc>Animated line-drawing illustration of pine trees made of stacked chevron lines growing from a horizon line, with a line-drawn butterfly looping overhead, a line-drawn bug crawling along the ground, and binary digits drifting upward.</desc>
+
+<line x1="20" y1="176" x2="660" y2="176" stroke="#5f8575" stroke-width="1.5" stroke-dasharray="1 5" stroke-linecap="round"/>
+
+<g transform="translate(90,176)"><g>
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0s" dur="1.5s" fill="freeze"/>
+<g transform="scale(0.65)">
+<line x1="0" y1="0" x2="0" y2="8" stroke="#5f8575" stroke-width="2"/>
+<polyline points="-16,8 0,-10 16,8" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-12,-4 0,-20 12,-4" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-8,-16 0,-30 8,-16" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g></g>
+
+<g transform="translate(220,176)"><g>
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.5s" dur="1.7s" fill="freeze"/>
+<g>
+<animateTransform attributeName="transform" type="rotate" values="-1;1;-1" dur="4.5s" begin="2.2s" repeatCount="indefinite" additive="sum"/>
+<line x1="0" y1="0" x2="0" y2="8" stroke="#5f8575" stroke-width="2"/>
+<polyline points="-16,8 0,-10 16,8" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-12,-4 0,-20 12,-4" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-8,-16 0,-30 8,-16" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g></g>
+
+<g transform="translate(350,176)"><g>
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.2s" dur="1.9s" fill="freeze"/>
+<g transform="scale(1.3)">
+<line x1="0" y1="0" x2="0" y2="8" stroke="#5f8575" stroke-width="2"/>
+<polyline points="-16,8 0,-10 16,8" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-12,-4 0,-20 12,-4" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-8,-16 0,-30 8,-16" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g></g>
+
+<g transform="translate(470,176)"><g>
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.9s" dur="1.5s" fill="freeze"/>
+<g transform="scale(0.75)">
+<animateTransform attributeName="transform" type="rotate" values="1;-1;1" dur="4s" begin="2.4s" repeatCount="indefinite" additive="sum"/>
+<line x1="0" y1="0" x2="0" y2="8" stroke="#5f8575" stroke-width="2"/>
+<polyline points="-16,8 0,-10 16,8" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-12,-4 0,-20 12,-4" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-8,-16 0,-30 8,-16" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g></g>
+
+<g transform="translate(590,176)"><g>
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.4s" dur="1.6s" fill="freeze"/>
+<g transform="scale(0.9)">
+<line x1="0" y1="0" x2="0" y2="8" stroke="#5f8575" stroke-width="2"/>
+<polyline points="-16,8 0,-10 16,8" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-12,-4 0,-20 12,-4" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="-8,-16 0,-30 8,-16" stroke="#5f8575" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g></g>
+
+<text x="60" y="90" font-size="12" fill="#9db8ab" font-family="monospace">01
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" begin="0s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -50" dur="5s" begin="0s" repeatCount="indefinite"/>
+</text>
+<text x="170" y="60" font-size="12" fill="#9db8ab" font-family="monospace">10
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -50" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+</text>
+<text x="300" y="40" font-size="12" fill="#9db8ab" font-family="monospace">1
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" begin="2.4s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -50" dur="5s" begin="2.4s" repeatCount="indefinite"/>
+</text>
+<text x="430" y="55" font-size="12" fill="#9db8ab" font-family="monospace">0
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" begin="0.6s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -50" dur="5s" begin="0.6s" repeatCount="indefinite"/>
+</text>
+<text x="560" y="35" font-size="12" fill="#9db8ab" font-family="monospace">11
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="5s" begin="1.8s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -50" dur="5s" begin="1.8s" repeatCount="indefinite"/>
+</text>
+
+<g>
+<animateMotion path="M40,55 C150,15 220,85 320,45 C420,10 500,80 620,50 C560,70 480,25 400,60 C300,90 220,30 140,55 C100,65 60,50 40,55" dur="14s" repeatCount="indefinite" rotate="auto"/>
+<line x1="0" y1="-4" x2="0" y2="6" stroke="#5f8575" stroke-width="1.3"/>
+<g>
+<animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.3s" repeatCount="indefinite"/>
+<path d="M0,0 Q-10,-10 -12,2 Q-10,10 0,3" stroke="#5f8575" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+<path d="M0,0 Q10,-10 12,2 Q10,10 0,3" stroke="#5f8575" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+</g>
+</g>
+
+<g>
+<animateMotion path="M60,174 L600,174 L60,174" dur="16s" repeatCount="indefinite"/>
+<circle cx="0" cy="0" r="4" fill="none" stroke="#5f8575" stroke-width="1.3"/>
+<line x1="-3" y1="2" x2="-7" y2="6" stroke="#5f8575" stroke-width="1"/>
+<line x1="0" y1="4" x2="0" y2="8" stroke="#5f8575" stroke-width="1"/>
+<line x1="3" y1="2" x2="7" y2="6" stroke="#5f8575" stroke-width="1"/>
+</g>
+</svg>
